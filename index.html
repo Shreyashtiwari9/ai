@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="AskAI - Ask questions, get helpful answers and use voice chat with our AI assistant.">
+
+    <meta name="keywords"
+          content="AI assistant, AI chat, AskAI, AI chatbot, voice AI, online AI">
+
+    <meta name="author"
+          content="AskAI">
+
+    <meta name="robots"
+          content="index, follow">
+
+    <meta name="theme-color"
+          content="#111827">
+
+    <title>AskAI - AI Assistant & Voice Chat</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- =========================
+         MOBILE OVERLAY
+    ========================== -->
+
+    <div id="overlay"></div>
+
+
+    <!-- =========================
+         SIDEBAR
+    ========================== -->
+
+    <aside class="sidebar"
+           id="sidebar">
+
+        <div class="sidebar-header">
+
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <span>AskAI</span>
+            </div>
+
+            <button id="closeSidebar"
+                    class="icon-btn"
+                    aria-label="Close menu">
+                ✕
+            </button>
+
+        </div>
+
+
+        <button id="newChatBtn"
+                class="new-chat-btn">
+
+            <span>＋</span>
+
+            New Chat
+
+        </button>
+
+
+        <div class="history-title">
+            Recent Chats
+        </div>
+
+
+        <div id="chatHistory"
+             class="chat-history">
+
+            <div class="empty-history">
+                No conversations yet
+            </div>
+
+        </div>
+
+
+        <div class="sidebar-bottom">
+
+            <button id="clearHistoryBtn"
+                    class="sidebar-btn">
+
+                🗑️ Clear History
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =========================
+         MAIN APP
+    ========================== -->
+
+    <main class="main">
+
+        <!-- HEADER -->
+
+        <header class="topbar">
+
+            <button id="menuBtn"
+                    class="icon-btn mobile-menu"
+                    aria-label="Open menu">
+
+                ☰
+
+            </button>
+
+
+            <div class="mobile-brand">
+                ✦ AskAI
+            </div>
+
+
+            <div class="topbar-right">
+
+                <button id="themeBtn"
+                        class="icon-btn"
+                        aria-label="Change theme">
+
+                    🌙
+
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- =========================
+             CHAT AREA
+        ========================== -->
+
+        <section class="chat-area"
+                 id="chatArea">
+
+
+            <!-- WELCOME -->
+
+            <div id="welcome"
+                 class="welcome">
+
+                <div class="welcome-icon">
+                    ✨
+                </div>
+
+
+                <h1>
+                    How can I help you?
+                </h1>
+
+
+                <p>
+                    Ask anything, learn something new,
+                    or solve a problem with AskAI.
+                </p>
+
+
+                <!-- SUGGESTIONS -->
+
+                <div class="suggestions">
+
+                    <button class="suggestion"
+                            data-prompt="Explain Java in simple words">
+
+                        💻
+                        <span>Explain Java</span>
+
+                    </button>
+
+
+                    <button class="suggestion"
+                            data-prompt="Help me create a website">
+
+                        🌐
+                        <span>Create a website</span>
+
+                    </button>
+
+
+                    <button class="suggestion"
+                            data-prompt="Give me study tips">
+
+                        📚
+                        <span>Study tips</span>
+
+                    </button>
+
+
+                    <button class="suggestion"
+                            data-prompt="Help me prepare for an interview">
+
+                        🎯
+                        <span>Interview preparation</span>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MESSAGES -->
+
+            <div id="messages"
+                 class="messages">
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             VOICE STATUS
+        ========================== -->
+
+        <div id="voiceStatus"
+             class="voice-status">
+
+            🎤 Listening...
+
+        </div>
+
+
+        <!-- =========================
+             INPUT AREA
+        ========================== -->
+
+        <section class="input-section">
+
+            <div class="input-box">
+
+
+                <button id="attachBtn"
+                        class="input-icon"
+                        aria-label="Attach file">
+
+                    📎
+
+                </button>
+
+
+                <input type="file"
+                       id="fileInput"
+                       hidden>
+
+
+                <textarea id="messageInput"
+                          rows="1"
+                          placeholder="Message AskAI..."
+                          aria-label="Message AskAI"></textarea>
+
+
+                <button id="micBtn"
+                        class="input-icon"
+                        aria-label="Voice input">
+
+                    🎤
+
+                </button>
+
+
+                <button id="sendBtn"
+                        class="send-btn"
+                        aria-label="Send message">
+
+                    ➤
+
+                </button>
+
+            </div>
+
+
+            <p class="disclaimer">
+
+                AskAI can make mistakes.
+                Check important information.
+
+            </p>
+
+        </section>
+
+
+        <!-- =========================
+             FOOTER
+        ========================== -->
+
+        <footer class="footer">
+
+            © 2026 AskAI ·
+            AI Assistant
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
